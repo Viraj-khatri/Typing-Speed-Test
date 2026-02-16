@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <video autoplay muted loop id="bgVideo">
+        <source src="keyboardTypingAnimation.mp4" type="video/mp4">
+        </video>
+    <h1>Typing Speed Test</h1>
+    <p>Click on the START button to accsess the text box</p>
+    <br>
+    <br>
+    <textarea id="sentences" placeholder="Click start button to start typing and begin your test" disabled></textarea>
+    <br>
+    <br> 
+    <button id="start"onclick="startTest()">Start</button>
+    <button id="stop" onclick="stopTest()">Stop</button>
+    <p>Time:<span id="time">0</span> Seconds</p>
+    <p>Speed: <span id="speed">0</span> WPM</p>
+    <p>Words: <span id="words">0</span></p>    
+   <script src="sketch.js"></script> 
+</body>
+</html>

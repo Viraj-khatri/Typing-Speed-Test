@@ -1,0 +1,38 @@
+body{
+    background :black;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+}
+
+#start{ 
+    background-color: greenyellow;
+}
+
+#stop{
+    background-color: red;
+}
+
+#stop,#start{
+    width: 130px;
+    height: 40px;
+    font-size: 30px;
+}
+
+#sentences{
+    background-color: aqua;
+    width: 500px;
+    height: 200px;
+    resize: none;
+    font-size: 30px;
+}
+
+#bgVideo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
